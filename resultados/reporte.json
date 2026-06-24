@@ -1,0 +1,29 @@
+{
+  "fecha_analisis": "2026-06-22T14:15:09",
+  "documento": "c:\\Users\\ACER\\Desktop\\WhatsApp Unknown 2026-06-22 at 14.02.48\\WhatsApp Image 2026-06-22 at 11.47.01 (1).jpeg",
+  "ocr": {
+    "metodo": "OCR (Tesseract)",
+    "texto": "— at e\n\ntron Ca César TIMBRADO 18500018\n\nFecha Inicio Vigencia 05/ 12/2025\nFecha Fin Vigencia 31/12/2026 ;\n) CESAR DA SILVA NUNEZ\n\nculos y equipos de uso doméstico Factura\n\nelectrodomésticos y accesorios RUC N°, 2983637-9 0 0 0 0 5 0 5\na Davalos c/ Sor Graciela Estigarnbia 0 y\n208 - Circuito Comercial - Encarnacion N°. 001-001\n\nCOND. DE VENTA: CONTADO[™] CREDITO[~]\n\nR.U.C,\nNOTA DE REMISION No.\nVALOR DE VENTA\nCLASE DE MERCADERIAS y/o SERVICIOS. 1 ne\n\nLIQ. DEL IVA: (5 o/o) (10 ofo)\n\nTOTAL DEL IVA:\n——— ne\nde: sg ig pe rem +0 Fecha de Impresién - dic. 2025 ORIGINAL: Cliente\ncabin at © rane Erovectacs Cant. 601 - 650,-\nArente al Club Universal -Tel.. (071) 202713 - Hab. N°. 1973 ant,\n\n94434 7% /\n\nDUPLICADO: Archivo Tributario\n\n",
+    "campos": {
+      "proveedor": "— at e",
+      "fecha": "31/12/2026",
+      "total": null,
+      "rfc_nit": null
+    },
+    "tiempo_seg": 0.85,
+    "costo_usd": 0.0
+  },
+  "llm": {
+    "metodo": "LLM (gemini)",
+    "texto": "Electrónica César\nPABLO CESAR DA SILVA NUÑEZ\nComercio al por menor de otros artículos y equipos de uso doméstico\nComercio al por menor de electrodomésticos y accesorios\nCalle Abog. Serafina Davalos c/ Sor Graciela Estigarribia\nCEL. (0984) 397 908 - Circuito Comercial - Encarnación\nTIMBRADO 18500018\nFecha Inicio Vigencia 05/12/2025\nFecha Fin Vigencia 31/12/2026\nFactura\nRUC Nº. 2983637-9 0000605\nNº. 001-001\nFECHA 15/12/2025\nCOND. DE VENTA: CONTADO\nCREDITO\nNombre o Razón Social Keilo SRL\nDIRECCION Encarnación\nR.U.C. 50093808-8\nNOTA DE REMISION No.\nCANT.\nCLASE DE MERCADERIAS y/o SERVICIOS\nPRECIO UNITARIO\nEXENTAS\nVALOR DE VENTA\n5%\n10%\n20 Stailer STK-R2\n45000\n900.000\n12 Secador Crow UL-1350\n35000\n420.000\n7 Radio LV-776\n75000\n425.000\n7 Radio LV-793\n65000\n455.000\n16 Doling DL-1179\n80000\n128.000\n8 LV-9649\n110000\n880.000\n12 Radio LV-3276\n50000\n600.000\nSUB TOTAL\nTOTAL A PAGAR Cinco millones ochociento diez mil guaraníes\nTOTAL: 5.810.000\nLIQ. DEL IVA: (5 o/o)\n(10 o/o)\nTOTAL DEL IVA:\nEL GRAFICO Imprenta de: Aníbal Sánchez F. - RUC 972821-0\nCalle Aquidabán 1086 c/ Agapito Ortiz y 2da. Proyectada\nfrente al Club Universal -Tel. (071) 202713- Hab. N°. 1973\nFecha de Impresión - dic. 2025\nCant. 601 - 650.-\nORIGINAL: Cliente\nDUPLICADO: Archivo Tributario\n274.973\n16.550.000",
+    "campos": {
+      "proveedor": "Electrónica César",
+      "fecha": "15/12/2025",
+      "total": "5810000",
+      "rfc_nit": "2983637-9"
+    },
+    "tiempo_seg": 13.378,
+    "costo_usd": 0.0
+  },
+  "ground_truth": null
+}

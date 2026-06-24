@@ -1,0 +1,14 @@
+# Dependencias del proyecto OCR vs LLM
+# Instalar con: pip install -r requirements.txt
+
+# OCR
+pytesseract             # Wrapper de Tesseract OCR
+Pillow                  # Manejo de imagenes (sin version fija: usa la mas reciente)
+
+# LLM (elige el que uses)
+anthropic               # API de Claude (de pago)
+openai                  # API de OpenAI (de pago)
+google-genai            # API de Google Gemini (capa gratuita)
+
+# Utilidades
+python-dotenv           # Cargar la API key desde .env

@@ -1,0 +1,16 @@
+# Claves y secretos (NUNCA subir)
+.env
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Resultados generados (opcional: descomenta si no quieres versionarlos)
+# resultados/
+
+# Sistema
+.DS_Store
+Thumbs.db

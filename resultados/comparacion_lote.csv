@@ -1,0 +1,2 @@
+﻿documento,ocr_proveedor,ocr_fecha,ocr_total,ocr_rfc_nit,ocr_tiempo_seg,ocr_error,llm_proveedor,llm_fecha,llm_total,llm_rfc_nit,llm_tiempo_seg,llm_error
+factura_ejemplo.png,,,,,,C:\Program Files\Tesseract-OCR\tesseract.exe is not installed or it's not in your PATH. See README file for more information.,,,,,,
